@@ -2,6 +2,15 @@
 
 配信支援ツール一式。歌枠用のカウントダウンタイマーと、Twitch/YouTubeのチャットイベント（初コメ・投げ銭・サブスク・サブスクギフト）を自動検知して時間を延長する中継サーバーで構成されています。
 
+
+## プロジェクト概要・開発状況
+
+配信中のイベントに応じて残り時間を自動延長し、配信者の手動操作を減らすことを目的とした個人開発プロジェクトです。
+
+- 開発段階：開発中（実配信での動作検証は未実施）
+- 主な技術：JavaScript、Node.js、WebSocket、SQLite、OBS
+- 設計資料：[仕様書](docs/SPEC.md)
+
 ## 構成
 
 ```
@@ -36,7 +45,7 @@ docs/                   … 仕様書
 ## ドキュメント
 
 - [仕様書 (docs/SPEC.md)](docs/SPEC.md) — タイマーのルール、システム構成、DB設計、開発フェーズ
-- [タスク一覧 (GitHub Issues)](https://github.com/toshishino/nobinyan/issues) — Milestone 1〜4で管理
+- [タスク一覧 (GitHub Issues)](https://github.com/toshishino/huenyan/issues) — Milestone 1〜4で管理
 
 ## 現在の状態
 
